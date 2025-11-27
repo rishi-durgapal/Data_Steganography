@@ -1,0 +1,35 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+package-lock 2.json
+
+# Environment
+.env
+backend/.env
+
+# Logs
+*.log
+*.pid
+
+# Temp files
+temp/
+backend/temp/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
